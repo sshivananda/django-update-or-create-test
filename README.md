@@ -1,5 +1,8 @@
 # Django Update or Create Test
 
+[![Django Tests](https://github.com/sshivananda/django-update-or-create-test/actions/workflows/test.yml/badge.svg)](https://github.com/sshivananda/django-update-or-create-test/actions/workflows/test.yml)
+[![Code Quality](https://github.com/sshivananda/django-update-or-create-test/actions/workflows/quality.yml/badge.svg)](https://github.com/sshivananda/django-update-or-create-test/actions/workflows/quality.yml)
+
 A Django project with an Employee model for testing update_or_create functionality and demonstrating email uniqueness constraints.
 
 ## Requirements
@@ -104,6 +107,25 @@ This project uses Poetry for dependency management, making it easy to share with
 - `poetry.lock` - Locked dependency versions (commit this to version control)
 - `README.md` - Setup and usage instructions
 - `setup.sh` - Automated setup script
+- `.github/workflows/` - GitHub Actions for CI/CD
+
+## Continuous Integration
+
+This project includes GitHub Actions workflows that automatically:
+
+- **Test Workflow** (`.github/workflows/test.yml`):
+  - Runs on Python 3.12
+  - Installs dependencies with Poetry
+  - Runs Django system checks
+  - Executes database migrations
+  - Runs the complete test suite
+
+- **Quality Workflow** (`.github/workflows/quality.yml`):
+  - Checks Django configuration
+  - Verifies no missing migrations
+  - Runs on every push and pull request
+
+The workflows ensure code quality and prevent regressions before merging changes.
 
 ## Employee Model
 
