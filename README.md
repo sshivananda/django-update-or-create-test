@@ -2,6 +2,11 @@
 
 A Django project with an Employee model for testing update_or_create functionality and demonstrating email uniqueness constraints.
 
+## Requirements
+
+- Python 3.12.x
+- Poetry for dependency management
+
 ## Features
 
 - Employee model with unique email constraint
